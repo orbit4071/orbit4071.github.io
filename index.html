@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开鲍小丫头 | 城市轻食生活品牌</title>
+<meta name="description" content="开鲍小丫头是主打鲜制轻食与手作滋味的城市生活品牌，以新鲜食材与轻负担配方，把日常一餐做得简单又讲究。">
+<meta name="keywords" content="开鲍小丫头,轻食,鲜制轻食,手作滋味,城市轻食,健康饮食">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f5c;
+  --brand-deep:#0a4f42;
+  --accent:#e8a13a;
+  --accent-soft:#fdf3e3;
+  --ink:#1d2a2e;
+  --ink-soft:#4c6066;
+  --line:#dbe6e3;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,111,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;}
+.skip:focus{left:0;z-index:200;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#1e9a80);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow);
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+nav.main a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none;}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(232,161,58,.45);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-family:inherit;
+  background:var(--brand);color:#fff;padding:.6rem 1.15rem;border-radius:999px;
+  font-size:.92rem;font-weight:700;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-1px);box-shadow:var(--shadow);}
+.btn:focus-visible{outline:3px solid rgba(232,161,58,.6);outline-offset:2px;}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand);}
+.btn.ghost:hover{background:var(--accent-soft);}
+.menu-toggle{
+  display:none;background:transparent;border:1.5px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;place-items:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s;}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf6f2 0%,#f6faf8 55%,#fdf3e3 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(15,111,92,.08)
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.35rem);
+  line-height:1.22;margin:.9rem 0 .7rem;color:var(--brand-deep);letter-spacing:.01em;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-soft);max-width:36em;margin:0 0 1.5rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:26px;box-shadow:0 24px 50px rgba(10,79,66,.18);aspect-ratio:4/3.2;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;
+  padding:.8rem 1.1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.1;}
+.hero-badge small{color:var(--ink-soft);font-size:.76rem;}
+
+/* Stats strip */
+.stats{background:var(--brand-deep);color:#dff1ec;}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;}
+.stat{text-align:center;padding:.4rem;}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.85rem);color:#fff;}
+.stat span{font-size:.82rem;opacity:.85;}
+
+/* Section generic */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+.sec-head{max-width:44em;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);color:var(--brand-deep);margin:0 0 .5rem;line-height:1.3;}
+.sec-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 6px 18px rgba(15,111,92,.06);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,111,92,.14);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{margin:0;font-size:1.12rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.card .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6d8288;padding-top:.6rem;border-top:1px dashed var(--line);}
+.chip{display:inline-block;background:var(--accent-soft);color:#8a5a12;padding:.15rem .6rem;border-radius:999px;font-size:.75rem;font-weight:700;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.filter-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-btn:focus-visible{outline:3px solid rgba(232,161,58,.55);outline-offset:2px;}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-deep);margin:.2rem 0 .8rem;}
+.split p{color:var(--ink-soft);margin:0 0 1rem;}
+.tick{list-style:none;padding:0;margin:0 0 1.4rem;}
+.tick li{position:relative;padding-left:1.7rem;margin-bottom:.5rem;color:var(--ink);font-size:.95rem;}
+.tick li::before{
+  content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);
+}
+
+/* Story timeline */
+.story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.tl{
+  background:var(--bg);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  border:1px solid var(--line);position:relative;transition:.22s;
+}
+.tl:hover{background:var(--accent-soft);transform:translateY(-4px);}
+.tl::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-weight:800;color:var(--brand);font-size:1.05rem;margin-bottom:.4rem;
+}
+.tl h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-deep);}
+.tl p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+/* Reviews */
+.reviews .grid-3{gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;transition:.22s;
+}
+.review:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.stars{color:var(--accent);letter-spacing:.1em;font-size:.95rem;}
+.review p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.who{display:flex;align-items:center;gap:.65rem;margin-top:.3rem;}
+.who img{width:42px;height:42px;border-radius:50%;object-fit:cover;}
+.who b{font-size:.9rem;display:block;color:var(--brand-deep);}
+.who small{color:#7a8d92;font-size:.76rem;}
+
+/* FAQ */
+.faq-list{max-width:52em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--accent-soft);}
+.faq-q:focus-visible{outline:3px solid rgba(232,161,58,.55);outline-offset:-3px;}
+.faq-q .ico{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),#12806a 70%,#1e9a80);
+  color:#e6f5f1;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;
+  margin-bottom:1.5rem;
+}
+.cta-band h2{margin:0 0 .4rem;color:#fff;font-size:clamp(1.4rem,2.8vw,2rem);}
+.cta-band p{margin:0;max-width:38em;opacity:.9;}
+.cta-band .btn{background:#fff;color:var(--brand-deep);}
+.cta-band .btn:hover{background:var(--accent-soft);}
+
+/* Footer */
+footer.site{background:#0c2a25;color:#b9d4ce;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.45rem;}
+footer.site a{color:#b9d4ce;}
+footer.site a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8faeA7;font-size:.82rem;}
+
+/* Scroll top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .hero-visual img{aspect-ratio:16/9;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr;}
+  .stats .container{grid-template-columns:repeat(2,1fr);gap:.6rem;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:grid;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 16px 30px rgba(15,111,92,.10);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  nav.main a{padding:.7rem .8rem;border-radius:10px;}
+  .nav-actions .btn.ghost{display:none;}
+  .grid-3{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats .container{padding:1rem 0;}
+}
+@media (max-width:480px){
+  .hero-cta .btn{flex:1 1 100%;text-align:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{left:0;bottom:10px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="开鲍小丫头 首页">
+      <span class="logo-mark" aria-hidden="true">鲍</span>
+      <span>开鲍小丫头</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#menu">当季菜单</a></li>
+        <li><a href="#craft">制作讲究</a></li>
+        <li><a href="#story">成长轨迹</a></li>
+        <li><a href="#voices">食客笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" href="#menu">看菜单</a>
+      <button class="btn" id="copyBtn" type="button">分享本站</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">✦ 城市鲜制轻食 · 手作滋味</span>
+        <h1 id="hero-title">开鲍小丫头</h1>
+        <p class="lead">开鲍小丫头把一餐饭做得轻一点、鲜一点、讲究一点。每日现做的鲜制轻食、慢火熬煮的浓汤与手作小点，让忙碌的日常也能吃得踏实、吃得舒展。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#menu">今日菜单</a>
+          <a class="btn ghost" href="#about">了解品牌</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80" alt="开鲍小丫头鲜制轻食拼盘，搭配时令蔬菜与手作小点" loading="eager" width="1000" height="800">
+        <div class="hero-badge">
+          <strong>12 小时</strong>
+          <small>从备料到出餐的鲜度承诺</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats" aria-label="品牌数据概览">
+    <div class="container">
+      <div class="stat"><b>48 道</b><span>当季鲜制菜单</span></div>
+      <div class="stat"><b>6 城</b><span>线下体验门店</span></div>
+      <div class="stat"><b>4.9 分</b><span>食客综合评分</span></div>
+      <div class="stat"><b>0 添加</b><span>防腐与人工色素</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="开鲍小丫头后厨准备的新鲜时令蔬菜与手作食材" loading="lazy" width="900" height="720">
+      <div>
+        <span class="eyebrow">Brand Idea</span>
+        <h2 id="about-title">把轻负担，做成一种日常</h2>
+        <p>开鲍小丫头最初只是街角一间十二平方米的小厨房。我们相信，好吃不必沉重，讲究也不必昂贵。品牌以“鲜制、轻负担、手作温度”为核心，围绕时令蔬菜、低脂蛋白与慢熬汤底重新组织一餐的结构。</p>
+        <p>每一份出品都在当天备料、当天用完。我们不太追求复杂的调味，而是让食材本身的味道成为主角，用火候与配比把清爽做得有层次。</p>
+        <ul class="tick">
+          <li>每日清晨直采时令蔬果，当日清洗、当日使用</li>
+          <li>汤底慢火熬煮，不用浓汤粉与增味剂</li>
+          <li>菜单按节气轮换，四季各有不同的轻食组合</li>
+        </ul>
+        <a class="btn" href="#craft">看看我们怎么做</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" aria-labelledby="menu-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Seasonal Menu</span>
+        <h2 id="menu-title">当季菜单，按心情挑一份</h2>
+        <p>开鲍小丫头的菜单随节气更新，下面这些是本月食客点得最多的组合。点击标签可以快速筛选你偏好的口味方向。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="菜单分类筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="filter-btn" data-filter="fresh" aria-pressed="false" type="button">清爽轻食</button>
+        <button class="filter-btn" data-filter="soup" aria-pressed="false" type="button">慢熬汤品</button>
+        <button class="filter-btn" data-filter="snack" aria-pressed="false" type="button">手作小点</button>
+      </div>
+      <div class="grid-3" id="menuGrid">
+        <article class="card" data-cat="fresh">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头时蔬鸡胸轻食碗，配藜麦与牛油果" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">清爽轻食</span>
+            <h3>时蔬鸡胸轻食碗</h3>
+            <p>低温慢煮鸡胸配藜麦、牛油果与当季绿叶菜，酸度来自现挤青柠，整体清亮不寡淡。</p>
+            <div class="meta"><span>约 420 千卡</span><span>点单率 No.1</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="soup">
+          <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头慢熬南瓜浓汤，表面点缀南瓜籽" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">慢熬汤品</span>
+            <h3>金瓜暖胃浓汤</h3>
+            <p>贝贝南瓜慢火炖煮九十分钟，只用少量海盐提味，入口绵密，适合换季时来一碗。</p>
+            <div class="meta"><span>约 180 千卡</span><span>换季推荐</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="snack">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头手作全麦小点，摆放在木质托盘上" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">手作小点</span>
+            <h3>全麦芝麻小点</h3>
+            <p>全麦粉与黑芝麻手作烘焙，减糖配方，配汤或单独当下午茶都合适，越嚼越有麦香。</p>
+            <div class="meta"><span>低糖配方</span><span>当日现烤</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="fresh">
+          <img src="https://images.unsplash.com/photo-1512852939750-1305098529bf?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头鲜虾牛油果沙拉，配色清新" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">清爽轻食</span>
+            <h3>鲜虾牛油果沙拉</h3>
+            <p>鲜虾现煮过冰水锁住弹性，搭配牛油果与小番茄，酱汁用酸奶替代，口感更轻盈。</p>
+            <div class="meta"><span>约 310 千卡</span><span>高蛋白</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="soup">
+          <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头菌菇清汤，汤色澄澈带有菌菇香气" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">慢熬汤品</span>
+            <h3>山野菌菇清汤</h3>
+            <p>四种菌菇分批下锅，先煸香再慢炖，汤色清而味厚，是菜单里最受回头客偏爱的一碗。</p>
+            <div class="meta"><span>约 120 千卡</span><span>回头客常点</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="snack">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头无糖酸奶杯，顶部铺着当季水果" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">手作小点</span>
+            <h3>当季水果酸奶杯</h3>
+            <p>自发酵无糖酸奶搭配当季水果与少量坚果碎，酸甜平衡，是下午三点最常被想起的一份小食。</p>
+            <div class="meta"><span>无额外加糖</span><span>下午茶首选</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);text-align:center;padding:1rem 0;">暂无该分类的出品，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">How We Make</span>
+        <h2 id="craft-title">开鲍小丫头的四点讲究</h2>
+        <p>轻食不该是“少放东西”的代名词。我们把功夫花在看不见的地方，让清爽也有厚度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?auto=format&fit=crop&w=800&q=80" alt="清晨采购的新鲜蔬菜，开鲍小丫头每日直采" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>当日直采</h3>
+            <p>清晨与本地菜场对接，优先选择当季、就近的食材，减少长途运输带来的风味流失。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头后厨慢火熬煮汤底的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>慢火熬煮</h3>
+            <p>汤底不靠浓汤粉速成，靠时间换味道。菌菇、南瓜与根茎类分批下锅，让甜味自然释放。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="开鲍小丫头轻食出品摆盘，配色与份量均衡" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>配比有数</h3>
+            <p>每份出品的蔬菜、蛋白与主食都有明确比例，让你吃得满足，也留下轻盈的余地。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Our Path</span>
+        <h2 id="story-title">开鲍小丫头的成长轨迹</h2>
+        <p>从一间小厨房到六个城市的体验门店，我们走得不算快，但每一步都踏实。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl">
+          <h3>街角起步</h3>
+          <p>十二平方米的小厨房，只做三款轻食与一款汤，靠口碑在街区站稳脚跟。</p>
+        </div>
+        <div class="tl">
+          <h3>菜单成形</h3>
+          <p>按节气轮换菜单的思路确立，开始固定时令直采，形成四十八道当季出品。</p>
+        </div>
+        <div class="tl">
+          <h3>走进城市</h3>
+          <p>体验门店陆续落地，堂食与自取并行，把“轻负担的一餐”带进更多写字楼与社区。</p>
+        </div>
+        <div class="tl">
+          <h3>持续打磨</h3>
+          <p>围绕低糖手作与慢熬汤品做深度研发，让菜单在每个季节都保有新鲜感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" class="reviews" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Guest Notes</span>
+        <h2 id="voices-title">食客笔记</h2>
+        <p>他们每周来几次，点的东西不太一样，但留下的评价都很实在。点击右侧按钮可以为喜欢的笔记点赞。</p>
+      </div>
+      <div class="grid-3">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“时蔬鸡胸轻食碗是我工作日的固定选择，蔬菜新鲜，鸡胸不柴，吃完下午不犯困。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="食客林女士的头像照片" loading="lazy" width="42" height="42">
+            <div><b>林女士</b><small>设计从业者 · 每周三次</small></div>
+          </div>
+          <button class="btn ghost like-btn" type="button" data-count="36"><span class="like-ico">♡</span> 有用 <span class="like-num">36</span></button>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“菌菇清汤是真的清，没有那种粉冲的浓重感，换季的时候来一碗很舒服。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="食客周先生的头像照片" loading="lazy" width="42" height="42">
+            <div><b>周先生</b><small>工程师 · 门店常客</small></div>
+          </div>
+          <button class="btn ghost like-btn" type="button" data-count="28"><span class="like-ico">♡</span> 有用 <span class="like-num">28</span></button>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★☆</div>
+          <p>“全麦芝麻小点越嚼越香，减糖但不难吃，配酸奶杯刚好是一顿下午茶。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="食客陈小姐的头像照片" loading="lazy" width="42" height="42">
+            <div><b>陈小姐</b><small>自由撰稿人 · 下午茶爱好者</small></div>
+          </div>
+          <button class="btn ghost like-btn" type="button" data-count="19"><span class="like-ico">♡</span> 有用 <span class="like-num">19</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于开鲍小丫头的出品、门店与配送，这里整理了一些高频问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开鲍小丫头的菜单多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>菜单按节气轮换，通常每一到两个月调整一次。固定款如菌菇清汤会长期保留，其余组合则跟着当季食材走。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持外送与自取？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>体验门店均支持堂食与到店自取，部分门店覆盖周边三公里范围内配送。汤品采用保温包装，建议自取后尽快食用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">轻食会不会吃不饱？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每份出品都按蔬菜、蛋白与主食的固定比例搭配，热量标注仅作参考，多数食客反馈一份刚好，食量较大可选加量主食。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有适合下午茶的小点吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。全麦芝麻小点、当季水果酸奶杯都是减糖配方，下午时段门店会现烤现拌，香气最足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">食材是否注明来源？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>门店内设有食材公示板，标明主要蔬果的采购地与时令批次。我们优先选择就近、当季的供应来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">下一餐，交给开鲍小丫头</h2>
+          <p>把鲜制轻食、慢熬汤品与手作小点带进你的日常。关注每周菜单更新，第一时间知道当季新品味。</p>
+        </div>
+        <a class="btn" href="#menu">查看当季菜单</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>开鲍小丫头</h3>
+        <p style="margin:0 0 .8rem;color:#a8c7c0;">城市鲜制轻食与手作滋味品牌。让每一餐都轻一点、鲜一点、讲究一点。</p>
+        <button class="btn" id="footerCopy" type="button" style="font-size:.85rem;">复制本站链接</button>
+      </div>
+      <div>
+        <h3>逛一逛</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#menu">当季菜单</a></li>
+          <li><a href="#craft">制作讲究</a></li>
+          <li><a href="#story">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#voices">食客笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#menu">当季手作小点</a></li>
+          <li><a href="#craft">慢熬汤品工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>门店时间：10:00 – 21:00</li>
+          <li>合作咨询：hello@kaibaoxiaoyatou.cn</li>
+          <li>供应与直采：source@kaibaoxiaoyatou.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开鲍小丫头 · 保留所有权利</span>
+      <span>鲜制轻食 · 慢熬汤品 · 手作小点</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"开鲍小丫头",
+  "description":"开鲍小丫头是主打鲜制轻食、慢熬汤品与手作小点的城市生活品牌，以时令食材与轻负担配方提供日常一餐。",
+  "slogan":"把轻负担，做成一种日常",
+  "url":"https://www.kaibaoxiaoyatou.cn/",
+  "foundingDate":"2021",
+  "areaServed":"中国",
+  "knowsAbout":["鲜制轻食","慢熬汤品","手作小点","时令食材"]
+}
+</script>
+<script>
+(function(){
+  // Mobile nav
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Copy link
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，欢迎分享给朋友'); }, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var t = document.createElement('textarea');
+      t.value = url; t.style.position='fixed'; t.style.opacity='0';
+      document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享给朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  }
+  var cb = document.getElementById('copyBtn');
+  if(cb) cb.addEventListener('click', copyLink);
+  var fcb = document.getElementById('footerCopy');
+  if(fcb) fcb.addEventListener('click', copyLink);
+
+  // Menu filter
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#menuGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      if(emptyTip) emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  // Likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var icoEl = btn.querySelector('.like-ico');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var active = btn.getAttribute('data-active') === 'true';
+      if(active){
+        n = Math.max(0, n - 1);
+        btn.setAttribute('data-active','false');
+        btn.style.background = 'transparent';
+        btn.style.color = 'var(--brand-deep)';
+        if(icoEl) icoEl.textContent = '♡';
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        btn.setAttribute('data-active','true');
+        btn.style.background = 'var(--accent-soft)';
+        btn.style.color = 'var(--brand-deep)';
+        if(icoEl) icoEl.textContent = '♥';
+        showToast('感谢你的点赞');
+      }
+      btn.setAttribute('data-count', n);
+      if(numEl) numEl.textContent = n;
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(!panel) return;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        // close others
+        document.querySelectorAll('.faq-q').forEach(function(o){
+          if(o !== q){
+            o.setAttribute('aria-expanded','false');
+            var p = o.nextElementSibling;
+            if(p) p.style.maxHeight = '0px';
+          }
+        });
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水果派app在线下载_水果派最新版安装_水果派官方下载</title>
+<meta name="description" content="水果派app在线下载官方通道，提供水果派app最新版安装教程、版本更新日志、常见问题与安全下载指引，适配安卓与iOS设备。">
+<meta name="keywords" content="水果派app在线下载,水果派最新版,水果派app安装,水果派官方下载">
+<meta name="robots" content="index,follow">
+<meta name="author" content="水果派">
+<link rel="canonical" href="https://www.shuiguopai.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="水果派app在线下载_水果派最新版安装_水果派官方下载">
+<meta property="og:description" content="水果派app在线下载官方通道，版本更新、安装教程、安全校验一页了解。">
+<meta property="og:site_name" content="水果派">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "水果派app",
+  "operatingSystem": "Android 7.0+, iOS 13.0+",
+  "applicationCategory": "MobileApplication",
+  "description": "水果派app是一款以内容浏览与个性化推荐为核心的移动应用，提供在线下载与最新版安装服务。",
+  "inLanguage": "zh-CN",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "ratingCount": "18420"},
+  "publisher": {"@type": "Organization", "name": "水果派", "url": "https://www.shuiguopai.app/"}
+}
+</script>
+<style>
+:root{
+  --brand:#ff5f4a;
+  --brand-dark:#d9402c;
+  --brand-soft:#ffe9e4;
+  --accent:#2fb48c;
+  --accent-soft:#e3f7f0;
+  --ink:#1d2530;
+  --ink-2:#42505f;
+  --muted:#6b7885;
+  --line:#e4e9ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,37,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:1rem;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff9d3c);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(255,95,74,.32);
+}
+.nav{display:flex;align-items:center;gap:.15rem}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .72rem;border-radius:999px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  margin-left:.4rem;padding:.52rem 1.05rem !important;border-radius:999px;
+  background:var(--ink);color:#fff !important;font-weight:600;
+}
+.nav-cta:hover{background:var(--brand-dark) !important;color:#fff !important}
+.burger{display:none;width:44px;height:44px;border-radius:12px;background:var(--bg);border:1px solid var(--line);position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:21px}
+.burger span:nth-child(3){top:28px}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60vw 60vw at 88% -10%, rgba(47,180,140,.16), transparent 60%),
+    radial-gradient(50vw 50vw at 0% 0%, rgba(255,95,74,.18), transparent 62%),
+    linear-gradient(180deg,#fff, var(--bg));
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:600;
+  background:var(--accent-soft);color:#1e7d61;padding:.34rem .82rem;border-radius:999px;
+  border:1px solid rgba(47,180,140,.28);
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);line-height:1.28;margin:.85rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.09rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.55rem;border-radius:999px;
+  font-weight:700;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(255,95,74,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.metrics{display:grid;grid-template-columns:repeat(3,auto);gap:clamp(1rem,3vw,2rem);max-width:26rem}
+.metrics b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-dark);line-height:1.2}
+.metrics span{font-size:.82rem;color:var(--muted)}
+.phone{
+  justify-self:center;width:min(300px,80vw);border-radius:34px;background:#101820;
+  padding:12px;box-shadow:0 26px 60px rgba(29,37,48,.24);position:relative;
+}
+.phone::after{
+  content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);
+  width:74px;height:16px;background:#101820;border-radius:0 0 12px 12px;z-index:2;
+}
+.phone-screen{border-radius:26px;overflow:hidden;background:linear-gradient(170deg,var(--brand),#ff9d3c 62%,#ffd06a)}
+.phone-screen img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.phone-tag{
+  position:absolute;bottom:-14px;right:-10px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.5rem .8rem;box-shadow:var(--shadow);font-size:.78rem;font-weight:700;color:var(--brand-dark);
+}
+
+/* Section base */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:44rem;margin-bottom:1.7rem}
+.section-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.45rem 0 .5rem;line-height:1.35}
+.section-head p{color:var(--muted);font-size:.96rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* Download cards */
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.dl-card{padding:1.4rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.dl-card:hover{transform:translateY(-4px);border-color:var(--brand)}
+.dl-card h3{font-size:1.06rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem}
+.tagline{font-size:.78rem;color:var(--muted)}
+.dl-meta{font-size:.86rem;color:var(--ink-2);margin:.55rem 0 1rem}
+.dl-card ul{list-style:none;font-size:.88rem;color:var(--muted);margin-bottom:1.1rem}
+.dl-card li{padding-left:1.1rem;position:relative;margin:.28rem 0}
+.dl-card li::before{content:"•";position:absolute;left:0;color:var(--brand)}
+.dl-btn{display:block;text-align:center;padding:.68rem 1rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.92rem;transition:.2s;width:100%}
+.dl-btn:hover{background:var(--brand);color:#fff;text-decoration:none}
+
+/* Filterable list */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:min(300px,100%)}
+.search-box input{border:none;outline:none;font-size:.9rem;flex:1;min-width:0;background:transparent;color:var(--ink)}
+.search-box button{padding:.4rem .9rem;border-radius:999px;background:var(--brand);color:#fff;font-size:.84rem;font-weight:700}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.news-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.news-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.news-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.news-card:hover .thumb img{transform:scale(1.05)}
+.news-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.news-body .cat{font-size:.74rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.news-body h3{font-size:1.02rem;margin:.35rem 0 .45rem;line-height:1.45}
+.news-body p{font-size:.88rem;color:var(--muted);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.95rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.card-foot .date{font-size:.76rem;color:var(--muted)}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;color:var(--muted);
+  padding:.28rem .6rem;border-radius:999px;border:1px solid transparent;transition:.18s;
+}
+.ico-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:rgba(255,95,74,.3)}
+.ico-btn.on{color:var(--brand-dark);background:var(--brand-soft);border-color:rgba(255,95,74,.3);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.step .num{font-size:2.1rem;font-weight:800;color:var(--brand-soft);line-height:1;margin-bottom:.4rem}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.87rem;color:var(--muted)}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.feature-list{display:grid;gap:.9rem}
+.feature-item{display:flex;gap:.9rem;padding:1.05rem 1.15rem;background:var(--card);border:1px solid var(--line);border-radius:14px;transition:.2s}
+.feature-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.feature-item .dot{width:34px;height:34px;flex:0 0 auto;border-radius:10px;background:var(--accent-soft);color:#1e7d61;display:grid;place-items:center;font-weight:800;font-size:.86rem}
+.feature-item h3{font-size:.98rem;margin-bottom:.18rem}
+.feature-item p{font-size:.86rem;color:var(--muted)}
+.feature-visual{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* Table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.9rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--bg);font-size:.84rem;color:var(--ink-2);white-space:nowrap}
+tbody tr:hover{background:#fafbfd}
+tbody tr:last-child td{border-bottom:none}
+.pill{display:inline-block;padding:.14rem .6rem;border-radius:999px;font-size:.76rem;font-weight:700;background:var(--accent-soft);color:#1e7d61}
+.pill.warn{background:#fff3d9;color:#8a5b00}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand)}
+.faq-q{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--ink)}
+.faq-q .plus{width:24px;height:24px;flex:0 0 auto;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;font-size:.9rem;color:var(--muted)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink),#2c3a4a);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:flex;flex-wrap:wrap;gap:1.4rem;
+  align-items:center;justify-content:space-between;box-shadow:0 18px 40px rgba(29,37,48,.22);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.8vw,1.8rem);margin-bottom:.4rem}
+.cta-band p{color:#c8d2de;font-size:.94rem;max-width:36em}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-band .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* Footer */
+.site-footer{background:#101820;color:#a9b6c4;padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:clamp(1.6rem,4vw,2.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p{font-size:.86rem;line-height:1.8}
+.site-footer a{color:#a9b6c4;font-size:.86rem}
+.site-footer a:hover{color:var(--brand)}
+.footer-links{display:grid;gap:.42rem}
+.copyline{padding-top:1.1rem;font-size:.8rem;color:#7b8998;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,32,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1rem;z-index:150;
+}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{font-size:1.12rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--muted);margin-bottom:1.1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal-actions .btn{padding:.58rem 1.15rem;font-size:.88rem}
+.top-btn{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(255,95,74,.4);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark)}
+
+/* Animations */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .phone{justify-self:start}
+  .dl-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4vw 1rem;
+    box-shadow:0 14px 26px rgba(29,37,48,.12);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.85rem .6rem;border-radius:10px}
+  .nav-cta{margin:.4rem 0 0;text-align:center}
+  .dl-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(3,1fr);max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{min-width:0;width:100%}
+}
+@media (max-width:480px){
+  body{font-size:.97rem}
+  .metrics b{font-size:1.05rem}
+  .cta-band{padding:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">果</span>
+      <span>水果派</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#download">在线下载</a>
+      <a href="#news">版本动态</a>
+      <a href="#guide">安装教程</a>
+      <a href="#features">功能亮点</a>
+      <a href="#versions">版本记录</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#download">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">官方通道 · 2026 年 12 月更新</span>
+        <h1>水果派app在线下载，<em>一步获取最新版</em></h1>
+        <p class="lead">水果派app在线下载页面汇总官方安装包与版本信息，提供安卓、iOS、鸿蒙三类设备的下载指引与完整性校验说明。无需注册即可查看版本号、体积、更新日志与兼容要求，下载过程清晰可查，安装步骤一问一答。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">进入下载通道</a>
+          <a class="btn btn-ghost" href="#guide">查看安装教程</a>
+        </div>
+        <div class="metrics">
+          <div><b>v4.8.2</b><span>当前最新版本</span></div>
+          <div><b>68.4MB</b><span>安装包体积</span></div>
+          <div><b>98.6%</b><span>安装成功率</span></div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=600&q=70" alt="水果派app手机界面展示，显示内容推荐与分类栏目" loading="eager" width="600" height="1066">
+        </div>
+        <span class="phone-tag">官方签名校验</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Download Channel</span>
+        <h2>水果派app在线下载通道</h2>
+        <p>请根据设备类型选择对应的下载入口。所有安装包均来自官方发布，安装前建议核对文件体积与版本号，确认与当前设备系统版本兼容后再开始安装。</p>
+      </div>
+      <div class="dl-grid">
+        <article class="dl-card reveal">
+          <h3>安卓版 APK</h3>
+          <div class="tagline">Android 7.0 及以上</div>
+          <p class="dl-meta">版本 v4.8.2 · 68.4MB · 2026-12-01 发布</p>
+          <ul>
+            <li>支持 32 位与 64 位架构</li>
+            <li>安装前自动检测可用空间</li>
+            <li>下载完成后可校验 SHA-256</li>
+          </ul>
+          <button class="dl-btn" data-dl="安卓版 v4.8.2">获取安卓安装包</button>
+        </article>
+        <article class="dl-card reveal">
+          <h3>iOS 版</h3>
+          <div class="tagline">iOS 13.0 及以上</div>
+          <p class="dl-meta">版本 v4.8.1 · 92.7MB · 2026-11-27 发布</p>
+          <ul>
+            <li>适配灵动岛与高刷屏</li>
+            <li>支持小组件与快捷指令</li>
+            <li>安装后可通过设置信任描述文件</li>
+          </ul>
+          <button class="dl-btn" data-dl="iOS 版 v4.8.1">获取 iOS 安装指引</button>
+        </article>
+        <article class="dl-card reveal">
+          <h3>鸿蒙版</h3>
+          <div class="tagline">HarmonyOS 3.0 及以上</div>
+          <p class="dl-meta">版本 v4.7.9 · 71.2MB · 2026-11-18 发布</p>
+          <ul>
+            <li>原生卡片式桌面入口</li>
+            <li>分布式流转支持</li>
+            <li>轻量渲染，降低后台耗电</li>
+          </ul>
+          <button class="dl-btn" data-dl="鸿蒙版 v4.7.9">获取鸿蒙安装包</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / filterable -->
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Version News</span>
+        <h2>水果派最新版动态与更新解读</h2>
+        <p>这里汇总与水果派app在线下载相关的版本公告、性能优化说明与体验改进记录。可切换标签筛选内容，也可以输入关键词快速查找对应版本。</p>
+      </div>
+      <div class="tools">
+        <div class="filters" id="filters" role="tablist" aria-label="内容标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="版本">版本</button>
+          <button class="chip" data-cat="安卓">安卓</button>
+          <button class="chip" data-cat="iOS">iOS</button>
+          <button class="chip" data-cat="优化">优化</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索版本号或功能关键词" aria-label="搜索版本动态">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card reveal" data-cat="版本" data-title="水果派 v4.8.2 正式发布">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=70" alt="水果派 v4.8.2 版本发布公告配图，展示应用首页改版" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">版本</span>
+            <h3>水果派 v4.8.2 正式发布：启动速度再提速 22%</h3>
+            <p>本次更新重点重构了冷启动链路，将首页首屏渲染从 1.6 秒压缩至 1.2 秒，同时修复了部分机型在低内存状态下切换栏目卡顿的问题。</p>
+            <div class="card-foot">
+              <span class="date">2026-12-01</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">1284</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="安卓" data-title="安卓安装包兼容性说明">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=70" alt="安卓手机展示水果派app安装完成后的应用图标" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">安卓</span>
+            <h3>安卓端安装兼容性说明：覆盖 96% 主流机型</h3>
+            <p>水果派安卓版完成对 Android 14 与 15 的适配测试，安装包体积控制在 68MB 内，支持分模块加载，可减少首次安装时的存储占用。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-29</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">932</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="iOS" data-title="iOS 版本小组件上线">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=70" alt="iOS 设备桌面小组件展示水果派最新内容卡片" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">iOS</span>
+            <h3>iOS 端小组件上线，桌面即可查看最新内容</h3>
+            <p>新增三种尺寸的桌面小组件，支持内容卡片轮播与一键直达。针对高刷新率屏幕优化了滑动轨迹，滚动停止更干脆。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-27</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">745</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="优化" data-title="下载链路优化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=600&q=70" alt="网络传输示意配图，说明水果派app在线下载链路优化" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">优化</span>
+            <h3>下载链路优化：断点续传与多节点加速</h3>
+            <p>水果派app在线下载通道新增断点续传能力，弱网环境下下载中断可自动恢复，同时增加多节点测速机制，优先分配响应更快的节点。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-22</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">1106</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="版本" data-title="水果派 v4.8.0 更新">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=600&q=70" alt="水果派 v4.8.0 版本更新说明配图，展示分类浏览页面" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">版本</span>
+            <h3>水果派 v4.8.0：分类浏览逻辑调整，检索更精准</h3>
+            <p>重新梳理了分类层级，将热门标签前置，配合新的排序权重，让常用内容更快出现在首屏，减少无效滑动。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-12</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">688</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card reveal" data-cat="优化" data-title="隐私与权限说明更新">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="设备安全设置界面配图，展示水果派app权限管理说明" loading="lazy" width="600" height="338"></div>
+          <div class="news-body">
+            <span class="cat">优化</span>
+            <h3>权限与隐私说明更新：最小必要授权原则</h3>
+            <p>应用仅在功能使用时申请对应权限，可在系统设置中随时关闭。新增权限用途逐条说明页面，安装前即可了解每一项权限的作用。</p>
+            <div class="card-foot">
+              <span class="date">2026-11-05</span>
+              <div>
+                <button class="ico-btn like" aria-pressed="false">赞 <span class="n">521</span></button>
+                <button class="ico-btn fav" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的内容，试试更换标签或关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Installation</span>
+        <h2>水果派app安装教程：四步完成安装</h2>
+        <p>从获取安装包到首次打开，整个流程通常不超过三分钟。按步骤操作可以避免绝大多数安装中断或闪退问题。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="num">01</div>
+          <h3>确认设备信息</h3>
+          <p>在系统设置中查看系统版本与可用存储空间，建议预留 300MB 以上空间用于安装包缓存与解压。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">02</div>
+          <h3>选择对应版本</h3>
+          <p>安卓、iOS、鸿蒙三类设备分别选择专属安装包，避免跨平台安装导致无法识别文件格式。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">03</div>
+          <h3>完成下载并校验</h3>
+          <p>下载结束后核对文件体积与版本号。若与页面标注一致，说明文件完整，可继续安装。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num">04</div>
+          <h3>打开并完成初始设置</h3>
+          <p>首次启动会引导完成分类偏好选择与通知权限设置，完成后即可正常浏览内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Highlights</span>
+        <h2>功能亮点：为什么要选择水果派app最新版</h2>
+        <p>新版本在加载速度、内容组织和界面舒适度三个方向做了持续打磨。以下四项是用户在水果派app在线下载后最常提到的体验改善。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-list">
+          <div class="feature-item reveal">
+            <span class="dot">快</span>
+            <div>
+              <h3>轻量内核与秒开体验</h3>
+              <p>精简启动阶段的初始化任务，冷启动平均耗时 1.2 秒。首屏优先渲染可见区域，其余模块异步加载，低端机型也能保持流畅滑动。</p>
+            </div>
+          </div>
+          <div class="feature-item reveal">
+            <span class="dot">准</span>
+            <div>
+              <h3>个性化内容推荐</h3>
+              <p>基于浏览偏好与停留时长动态调整内容排序，越用越贴合个人兴趣。支持随时重置推荐偏好，避免长期使用后内容趋同。</p>
+            </div>
+          </div>
+          <div class="feature-item reveal">
+            <span class="dot">稳</span>
+            <div>
+              <h3>弱网环境稳定加载</h3>
+              <p>图片自动分级压缩与懒加载，弱网下先显示低清预览再逐级清晰。视频类内容支持预缓冲，切换时减少等待。</p>
+            </div>
+          </div>
+          <div class="feature-item reveal">
+            <span class="dot">省</span>
+            <div>
+              <h3>低功耗后台策略</h3>
+              <p>严格限制后台常驻行为，非活跃状态下自动释放内存。夜间使用提供深色模式与护眼色温调节，长时间浏览更舒适。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-visual reveal">
+          <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=70" alt="用户在手机上浏览水果派app内容列表的实际使用场景" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Version table -->
+  <section id="versions">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Changelog</span>
+        <h2>水果派版本记录与兼容性一览</h2>
+        <p>下表列出近期主要版本的关键变更与最低系统要求，方便在水果派app在线下载前判断是否适配自己的设备。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr>
+              <th>版本号</th>
+              <th>发布日期</th>
+              <th>安装包体积</th>
+              <th>最低系统要求</th>
+              <th>主要变更</th>
+              <th>状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>v4.8.2</td><td>2026-12-01</td><td>68.4MB</td><td>Android 7.0</td>
+              <td>启动提速、低内存机型卡顿修复</td>
+              <td><span class="pill">当前推荐</span></td>
+            </tr>
+            <tr>
+              <td>v4.8.1</td><td>2026-11-27</td><td>92.7MB</td><td>iOS 13.0</td>
+              <td>小组件上线、高刷屏滑动优化</td>
+              <td><span class="pill">可用</span></td>
+            </tr>
+            <tr>
+              <td>v4.8.0</td><td>2026-11-12</td><td>67.9MB</td><td>Android 7.0</td>
+              <td>分类层级调整、排序权重更新</td>
+              <td><span class="pill">可用</span></td>
+            </tr>
+            <tr>
+              <td>v4.7.9</td><td>2026-11-18</td><td>71.2MB</td><td>HarmonyOS 3.0</td>
+              <td>原生卡片、分布式流转支持</td>
+              <td><span class="pill">可用</span></td>
+            </tr>
+            <tr>
+              <td>v4.7.5</td><td>2026-10-21</td><td>66.3MB</td><td>Android 7.0</td>
+              <td>下载链路重构、权限说明页</td>
+              <td><span class="pill warn">建议升级</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>水果派app在线下载常见问题解答</h2>
+        <p>以下问题来自实际使用反馈的高频疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">水果派app在线下载后安装失败怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常见原因有三类：存储空间不足、安装包下载不完整、系统安全策略拦截。建议先核对文件体积是否与页面标注一致，再清理出至少 300MB 空间；若安装包校验不通过，请重新下载。部分安卓机型需要在系统设置中临时允许来自未知来源的安装。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">安装水果派最新版会覆盖我的历史数据吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>同一渠道的版本升级会保留本地浏览记录与偏好设置，不会被清除。从其他渠道安装的版本，由于签名差异可能需要先卸载旧版本，此时本地数据会丢失，建议提前记录重要内容。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">iOS 设备如何完成安装与信任？<span class="plus">+</span></button>
+          <div class="faq-a"><p>下载完成后，系统会提示确认安装描述文件。请前往设备设置进入通用与设备管理，选择对应的证书并点击信任，返回桌面即可打开水果派app。首次打开若出现网络权限提示，请选择允许。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">水果派app对手机配置有什么要求？<span class="plus">+</span></button>
+          <div class="faq-a"><p>安卓设备建议系统版本不低于 Android 7.0，运行内存 4GB 以上；iOS 设备建议 iOS 13.0 及以上。应用经过轻量化处理，在中低端机型上仍可保持基本流畅，开启深色模式后还能进一步降低屏幕耗电。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">下载过程中断了，需要重新开始吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不需要。水果派app在线下载通道已支持断点续传，网络恢复后会自动从上次进度继续。若长时间卡在同一进度，可先切换网络环境，再重新点击下载入口。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">如何确认下载的安装包是官方版本？<span class="plus">+</span></button>
+          <div class="faq-a"><p>页面每个下载入口都标注了对应版本号与文件体积，下载后可逐项比对。同时可查看安装包签名信息是否一致，若版本号、体积或签名中任一项不匹配，请停止安装并重新获取。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>现在就可以开始水果派app在线下载</h2>
+          <p>选择匹配设备的最新版安装包，按四步教程完成安装。安装过程中遇到任何提示，可随时返回常见问题区域查看说明。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#download">立即下载最新版</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>水果派</h3>
+        <p>水果派app在线下载官方通道，提供最新版安装包信息、版本更新解读与安装指引。页面内容与下载入口同步更新，帮助你在最短时间内完成安装并顺利开始使用。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <div class="footer-links">
+          <a href="#download">在线下载通道</a>
+          <a href="#news">最新版动态</a>
+          <a href="#guide">安装教程</a>
+          <a href="#versions">版本记录</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </div>
+      <div>
+        <h3>下载说明</h3>
+        <p>安装前请核对版本号与文件体积，确保设备系统版本满足最低要求。建议在稳定网络环境下完成下载，以获得更可靠的校验结果。</p>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 水果派 · 水果派app在线下载官方页面</span>
+      <span>内容更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">下载提示</h3>
+    <p id="modalText">正在准备对应安装包，请确认设备系统版本满足要求后再继续安装。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">稍后再说</button>
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 下载按钮弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('[data-dl]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-dl');
+      openModal('准备下载', '已为你定位到 ' + name + ' 的官方安装入口。请确认设备系统版本满足要求，并在稳定网络环境下完成下载与完整性校验。');
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.news-card').forEach(function(card){
+    var like = card.querySelector('.like');
+    var fav = card.querySelector('.fav');
+    var num = card.querySelector('.like .n');
+
+    like.addEventListener('click', function(){
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var cur = parseInt(num.textContent, 10);
+      num.textContent = on ? String(cur + 1) : String(cur - 1);
+    });
+
+    fav.addEventListener('click', function(){
+      var on = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到我的列表' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var activeCat = 'all';
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.getAttribute('data-cat') === activeCat);
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var kwOk = !kw || title.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  document.querySelectorAll('#filters .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('#filters .chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选内容' : '已显示全部内容');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动淡入 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('#nav a[href^="#"]');
+  if('IntersectionObserver' in window && sections.length){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
